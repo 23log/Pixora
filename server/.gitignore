@@ -1,0 +1,20 @@
+# Dependency folder
+node_modules/
+
+# Environment variables
+.env
+
+# Vim/NeoVim swap files
+*.swp
+*.swo
+
+# Logs (common in Node apps)
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
